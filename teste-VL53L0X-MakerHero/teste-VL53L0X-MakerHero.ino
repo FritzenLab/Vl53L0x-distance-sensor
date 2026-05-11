@@ -1,6 +1,6 @@
 #include <Wire.h>
 #include "Adafruit_VL53L0X.h"
-#define led 2 // pino D0 do Xiao ESP32-C3
+#define led 13 // pino 13 do Arduino UNO
 
 Adafruit_VL53L0X sensor = Adafruit_VL53L0X();
 VL53L0X_RangingMeasurementData_t medicao;
